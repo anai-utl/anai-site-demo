@@ -158,6 +158,8 @@ document.addEventListener('DOMContentLoaded',()=>{
     'exposicao-gesto-move': ['assets/media2026/src_04.webp','Cartaz da exposição O Gesto que nos Move'],
     'mercadinho-santo-antonio': ['assets/media2026/src_08.webp','Cartaz do Mercadinho de Natal Solidário'],
     'convivio-natalicio-utl': ['assets/media2026/src_27.webp','Cartaz do Convívio Natalício da UTL'],
+    'natal-ia': ['assets/media2026/src_26.webp','Cartaz do minicurso Natal com Inteligência Artificial'],
+    'ceramica-natal': ['assets/media2026/2026-12-08_19_workshop_ceramica_natal.webp','Cartaz do workshop de Cerâmica de Natal'],
     'workshop-pintura-coimbrashopping': ['assets/media2026/src_29.webp','Cartaz da agenda natalícia ANAI'],
     'venda-natal-coimbrashopping': [null,null]
   };
