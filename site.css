@@ -161,3 +161,9 @@
  .top>.brand{min-width:0}
 }
 /* Restaura a legibilidade de todos os títulos; os separadores não aparecem no menu recolhido. */
+
+/* SITE-21: capas reais das iniciativas quando instaladas */
+#proximos-eventos .event-card{overflow:hidden}
+#proximos-eventos .event-poster-link{width:100%;display:block;border:0;border-radius:8px;overflow:hidden;padding:0;margin:0 0 10px;background:#fff;flex:none}
+#proximos-eventos .event-poster{width:100%;height:160px;object-fit:cover;object-position:center;background:white}
+#proximos-eventos .event-poster-link:hover .event-poster{filter:brightness(.96)}
