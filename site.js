@@ -111,7 +111,14 @@ document.addEventListener('DOMContentLoaded',()=>{
     'viagem-anual':['assets/media2026/src_05.webp','Cartaz Viagem Anual da UTL — Bernina Express'],
     'catedra-sousa-fernandes':['assets/media2026/src_25.webp','Cartaz Cátedra Sousa Fernandes — Rui Lobo'],
     'campanha-solidaria-animais':['assets/media2026/passeio_solidario.webp','Fotografia da acção solidária divulgada pela ANAI'],
-    'video-anai-caceres':['assets/media2026/video_caceres_capa.webp','Apresentação em castelhano da ANAI']
+    'video-anai-caceres':['assets/media2026/video_caceres_capa.webp','Apresentação em castelhano da ANAI'],
+    'formacao-cuidara-de-mim':['assets/media2026/2026-11-11_quem_cuidara_de_mim.webp','Cartaz da formação Quem cuidará de mim?'],
+    'encontro-pedro-vaz-serra':['assets/media2026/2026-11-04_encontro_pedro_vaz_serra.webp','Cartaz do encontro com Pedro Vaz Serra'],
+    'viagem-irmania-caramulo':['assets/media2026/2026-10-30_viagem_irmania_caramulo.webp','Cartaz da viagem à Irmânia e ao Caramulo'],
+    'abertura-utl-2026':['assets/media2026/2026-10-23_abertura_ano_letivo.webp','Cartaz da abertura do ano lectivo da UTL'],
+    'encontro-cristina-figueiredo':['assets/media2026/2026-10-14_encontro_cristina_figueiredo.webp','Cartaz do encontro com Cristina Figueiredo'],
+    'assembleia-geral':['assets/media2026/2026-11-26_convocatoria_assembleia_geral.webp','Convocatória da Assembleia Geral da ANAI'],
+    'ceramica-natal':['assets/media2026/2026-12-08_19_workshop_ceramica_natal.webp','Cartaz do workshop de Cerâmica de Natal']
   };
   if(page==='noticias-e-agenda.html'){
     for(const [id,[src,alt]] of Object.entries(posters)){
