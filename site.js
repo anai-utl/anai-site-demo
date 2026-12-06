@@ -48,7 +48,7 @@ document.addEventListener('DOMContentLoaded',()=>{
     },
     'a-anai.html':{
       hero:'assets/sede_anai_fotografia_documental.jpg',
-      cards:[null,'assets/oficina_ia.jpg','assets/media2026/formacao_equipa.webp','assets/media2026/assembleia_sala.webp',false,false]
+      cards:[null,'assets/oficina_ia.jpg',false,false,false,false]
     },
     'servicos-e-valencias.html':{
       hero:'assets/atividade_oficina_gerada_ia.webp',
@@ -56,19 +56,19 @@ document.addEventListener('DOMContentLoaded',()=>{
     },
     'centro-de-dia.html':{
       hero:'assets/acolhimento_ia.jpg',
-      cards:[false,'assets/media2026/src_02.webp',false,'assets/media2026/src_03.webp',false,null]
+      cards:[false,false,false,false,false,null]
     },
     'utl.html':{
-      hero:'assets/media2026/abertura_utl_publico.webp',
-      cards:['assets/aprendizagem_ia.jpg',false,'assets/atividade_oficina_gerada_ia.webp',false,'assets/media2026/src_01.webp',false]
+      hero:'assets/media2026/src_01.webp',
+      cards:['assets/aprendizagem_ia.jpg',false,'assets/atividade_oficina_gerada_ia.webp',false,false,false]
     },
     'noticias-e-agenda.html':{
       hero:'assets/participacao_gerada_ia.webp',
-      cards:[false,false,'assets/media2026/mercadinho_anai.webp']
+      cards:[false,false,false]
     },
     'participar.html':{
-      hero:'assets/media2026/passeio_solidario.webp',
-      cards:[false,'assets/media2026/visita_institucional.webp','assets/media2026/src_06.webp','assets/media2026/src_07.webp',false]
+      hero:'assets/media2026/src_06.webp',
+      cards:[false,'assets/media2026/src_03.webp','assets/media2026/src_06.webp','assets/media2026/src_07.webp',false]
     }
   };
   const makeTextOnly=img=>{
@@ -110,8 +110,7 @@ document.addEventListener('DOMContentLoaded',()=>{
     'natal-ia':['assets/media2026/src_26.webp','Cartaz Natal com Inteligência Artificial'],
     'viagem-anual':['assets/media2026/src_05.webp','Cartaz Viagem Anual da UTL — Bernina Express'],
     'catedra-sousa-fernandes':['assets/media2026/src_25.webp','Cartaz Cátedra Sousa Fernandes — Rui Lobo'],
-    'campanha-solidaria-animais':['assets/media2026/passeio_solidario.webp','Fotografia da acção solidária divulgada pela ANAI'],
-    'video-anai-caceres':['assets/media2026/video_caceres_capa.webp','Apresentação em castelhano da ANAI'],
+    'campanha-solidaria-animais':['assets/media2026/src_06.webp','Fotografia da acção solidária divulgada pela ANAI'],
     'formacao-cuidara-de-mim':['assets/media2026/2026-11-11_quem_cuidara_de_mim.webp','Cartaz da formação Quem cuidará de mim?'],
     'encontro-pedro-vaz-serra':['assets/media2026/2026-11-04_encontro_pedro_vaz_serra.webp','Cartaz do encontro com Pedro Vaz Serra'],
     'viagem-irmania-caramulo':['assets/media2026/2026-10-30_viagem_irmania_caramulo.webp','Cartaz da viagem à Irmânia e ao Caramulo'],
