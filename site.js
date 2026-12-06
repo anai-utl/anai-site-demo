@@ -139,3 +139,43 @@ document.addEventListener('DOMContentLoaded',()=>{
     .sort((a,b)=>(a.dataset.eventDate||'').localeCompare(b.dataset.eventDate||''))
     .forEach(card=>listing.appendChild(card));
 });
+
+/* SITE-21: cabeçalho sem a sigla repetida junto ao símbolo. */
+document.addEventListener('DOMContentLoaded',()=>{
+  const headerName=document.querySelector('header.top .brand strong');
+  if(headerName?.textContent.trim()==='ANAI')headerName.remove();
+});
+/* SITE-21: capas de cartaz nas Próximas iniciativas e na Agenda.
+   Só carrega imagens existentes: não expõe links quebrados. */
+document.addEventListener('DOMContentLoaded',()=>{
+  const posters={
+    'exposicao-gesto-move': ['assets/media2026/src_04.webp','Cartaz da exposição O Gesto que nos Move'],
+    'mercadinho-santo-antonio': ['assets/media2026/src_08.webp','Cartaz do Mercadinho de Natal Solidário'],
+    'convivio-natalicio-utl': ['assets/media2026/src_27.webp','Cartaz do Convívio Natalício da UTL'],
+    'workshop-pintura-coimbrashopping': ['assets/media2026/src_29.webp','Cartaz da agenda natalícia ANAI'],
+    'venda-natal-coimbrashopping': [null,null]
+  };
+  document.querySelectorAll('#proximos-eventos .event-card').forEach(card=>{
+    if(card.querySelector('.event-poster-link'))return;
+    const link=card.querySelector('a[href*="#"]');
+    const id=link?.getAttribute('href')?.split('#')[1];
+    if(!id||!posters[id]||!posters[id][0])return;
+    const [src,alt]=posters[id];
+    const probe=new Image();
+    probe.onload=()=>{
+      if(!card.isConnected)return;
+      const a=document.createElement('a');
+      a.className='event-poster-link';
+      a.href=link.getAttribute('href');
+      a.setAttribute('aria-label','Ver detalhes: '+alt);
+      const img=document.createElement('img');
+      img.className='event-poster';
+      img.src=src;img.alt=alt;img.loading='lazy';
+      a.append(img);card.prepend(a);
+    };
+    probe.src=src;
+  });
+  const agenda=document.getElementById('arquivo-eventos');
+  // Os cartazes na Agenda são tratados pelo bloco SITE-20;
+  // as capas acima estão reservadas à página inicial.
+});
