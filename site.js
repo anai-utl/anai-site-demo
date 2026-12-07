@@ -60,7 +60,7 @@ document.addEventListener('DOMContentLoaded',()=>{
     },
     'utl.html':{
       hero:'assets/media2026/src_01.webp',
-      cards:['assets/aprendizagem_ia.jpg',false,'assets/atividade_oficina_gerada_ia.webp',false,false,false]
+      cards:['assets/aprendizagem_ia.jpg','assets/participacao_ia.jpg','assets/atividade_oficina_gerada_ia.webp','assets/media2026/src_02.webp','assets/media2026/src_06.webp','assets/media2026/src_07.webp']
     },
     'noticias-e-agenda.html':{
       hero:'assets/participacao_gerada_ia.webp',
