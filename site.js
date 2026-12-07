@@ -42,35 +42,97 @@ document.addEventListener('DOMContentLoaded',()=>{
   const facade=/\/(?:sede_anai_fotografia_documental|oficina_idoso_foto_documental_utilizador)\.jpg$/;
   const page=decodeURI(location.pathname.split('/').pop()||'index.html');
   const media={
-    'index.html':{
-      hero:'assets/aprendizagem_ia.jpg',
-      cards:['assets/acolhimento_ia.jpg','assets/convívio_ia.jpg',null,null]
-    },
-    'a-anai.html':{
-      hero:'assets/sede_anai_fotografia_documental.jpg',
-      cards:['assets/paineis/anai_historia.webp','assets/oficina_ia.jpg','assets/paineis/anai_recursos_humanos.webp','assets/paineis/anai_orgaos_sociais.webp','assets/paineis/anai_documentos.webp','assets/paineis/anai_sustentabilidade.webp']
-    },
-    'servicos-e-valencias.html':{
-      hero:'assets/atividade_oficina_gerada_ia.webp',
-      cards:[null,'assets/apoio_ia.jpg','assets/paineis/anai_recursos_humanos.webp','assets/participar/participar_banner.webp','assets/participar/participar_donativos.webp','assets/aprendizagem_ia.jpg']
-    },
-    'centro-de-dia.html':{
-      hero:'assets/acolhimento_ia.jpg',
-      cards:[false,false,false,false,false,null]
-    },
-    'utl.html':{
-      hero:'assets/media2026/src_01.webp',
-      cards:['assets/aprendizagem_ia.jpg','assets/paineis/utl_horarios.webp','assets/atividade_oficina_gerada_ia.webp','assets/paineis/utl_como_frequentar.webp','assets/paineis/utl_actividades.webp','assets/paineis/utl_actualidade.webp']
-    },
-    'noticias-e-agenda.html':{
-      hero:'assets/participacao_gerada_ia.webp',
-      cards:[false,false,false]
-    },
-    'participar.html':{
-      hero:'assets/participar/participar_banner.webp',
-      cards:['assets/participar/participar_associados.webp','assets/participar/participar_voluntariado.webp','assets/participar/participar_donativos.webp','assets/participar/participar_parcerias.webp','assets/participar/participar_recrutamento.webp']
-    }
-  };
+  "index.html": {
+    "hero": "assets/paineis/home_hero.webp",
+    "cards": [
+      "assets/paineis/home_servicos.webp",
+      "assets/paineis/home_utl.webp",
+      "assets/paineis/home_associacao.webp",
+      "assets/paineis/home_contactos.webp"
+    ]
+  },
+  "a-anai.html": {
+    "hero": "assets/paineis/anai_hero.webp",
+    "cards": [
+      "assets/paineis/anai_historia.webp",
+      "assets/oficina_ia.jpg",
+      "assets/paineis/anai_recursos_humanos.webp",
+      "assets/paineis/anai_orgaos_sociais.webp",
+      "assets/paineis/anai_documentos.webp",
+      "assets/paineis/anai_sustentabilidade.webp"
+    ]
+  },
+  "servicos-e-valencias.html": {
+    "hero": "assets/atividade_oficina_gerada_ia.webp",
+    "cards": [
+      "assets/paineis/servicos_oficina.webp",
+      "assets/apoio_ia.jpg",
+      "assets/paineis/servicos_apoio.webp",
+      "assets/paineis/servicos_alargado.webp",
+      "assets/paineis/servicos_banco.webp",
+      "assets/paineis/servicos_observatorio.webp"
+    ]
+  },
+  "centro-de-dia.html": {
+    "hero": "assets/acolhimento_ia.jpg",
+    "cards": [
+      false,
+      false,
+      false,
+      false,
+      false,
+      false
+    ]
+  },
+  "utl.html": {
+    "hero": "assets/media2026/src_01.webp",
+    "cards": [
+      "assets/aprendizagem_ia.jpg",
+      "assets/paineis/utl_horarios.webp",
+      "assets/paineis/utl_minicursos.webp",
+      "assets/paineis/utl_como_frequentar.webp",
+      "assets/paineis/utl_actividades.webp",
+      "assets/paineis/utl_actualidade.webp"
+    ]
+  },
+  "contactos.html": {
+    "hero": "assets/paineis/contactos_hero.webp",
+    "cards": []
+  },
+  "noticias-e-agenda.html": {
+    "hero": "assets/participacao_gerada_ia.webp",
+    "cards": [
+      false,
+      false,
+      false
+    ]
+  },
+  "participar.html": {
+    "hero": "assets/participar/participar_banner.webp",
+    "cards": [
+      "assets/participar/participar_associados.webp",
+      "assets/participar/participar_voluntariado.webp",
+      "assets/participar/participar_donativos.webp",
+      "assets/participar/participar_parcerias.webp",
+      "assets/participar/participar_recrutamento.webp"
+    ]
+  }
+};
+  const site35Alt={
+  "home_hero.webp": "Grupo sénior conversa sobre iniciativas comunitárias, imagem ilustrativa gerada por IA",
+  "home_servicos.webp": "Colaboradora presta informações a uma pessoa sénior, imagem ilustrativa gerada por IA",
+  "home_utl.webp": "Docente apresenta uma aula a alunos seniores, imagem ilustrativa gerada por IA",
+  "home_associacao.webp": "Participantes observam fotografias de memória histórica, imagem ilustrativa gerada por IA",
+  "home_contactos.webp": "Utentes consultam um placard de informações e contactos, imagem ilustrativa gerada por IA",
+  "anai_hero.webp": "Reunião de pessoas de diferentes gerações numa associação, imagem ilustrativa gerada por IA",
+  "servicos_oficina.webp": "Pessoas seniores participam numa oficina de aguarela, imagem ilustrativa gerada por IA",
+  "servicos_apoio.webp": "Colaboradora apoia uma pessoa idosa no atendimento individual, imagem ilustrativa gerada por IA",
+  "servicos_alargado.webp": "Pessoa idosa consulta informação com acompanhante, imagem ilustrativa gerada por IA",
+  "servicos_banco.webp": "Pessoa sénior experimenta um andarilho com orientação, imagem ilustrativa gerada por IA",
+  "servicos_observatorio.webp": "Participantes analisam dados e gráficos sobre envelhecimento, imagem ilustrativa gerada por IA",
+  "utl_minicursos.webp": "Formandos seniores participam numa oficina de pintura, imagem ilustrativa gerada por IA",
+  "contactos_hero.webp": "Pessoas seniores consultam informações e horários num placard, imagem ilustrativa gerada por IA"
+};
   const makeTextOnly=img=>{
     const card=img.closest('.card, .feature');
     if(card)card.classList.add('photo-text-only');
@@ -89,7 +151,7 @@ document.addEventListener('DOMContentLoaded',()=>{
       preload.onload=()=>{
         if(!img.isConnected)return;
         img.setAttribute('src',target);
-        if(img.dataset.aiAlt)img.alt=img.dataset.aiAlt;
+        img.alt=site35Alt[target.split('/').pop()]||img.dataset.aiAlt||img.alt;
         img.closest('.card, .feature')?.classList.remove('photo-text-only');
       };
       preload.onerror=()=>{/* manter a imagem anterior até existir o novo ficheiro */};
@@ -104,7 +166,7 @@ document.addEventListener('DOMContentLoaded',()=>{
     check.onload=()=>{
       if(!img.isConnected)return;
       img.setAttribute('src',target);
-      img.alt=img.alt.includes('Fachada')?img.alt:'Fotografia ou cartaz relativo ao conteúdo apresentado';
+      img.alt=site35Alt[target.split('/').pop()]||img.alt;
       card?.classList.remove('photo-text-only');
     };
     check.onerror=()=>{makeTextOnly(img)};
