@@ -206,3 +206,9 @@
 .statutes-approval p{white-space:pre-line;font-size:15px;line-height:1.55;margin:0 0 10px}
 @media(max-width:790px){.statute-chapter .statute-grid{grid-template-columns:1fr}.institutional-document .document-actions{flex-direction:column;align-items:stretch}.statutes-approval{padding:16px}}
 @media print{.statute-chapter .statute-grid{grid-template-columns:1fr}.statute-chapter .detail{break-inside:avoid}.institutional-document .document-actions{display:none}}
+
+/* SITE-31: largura de colunas estável em todas as tabelas de horários. */
+.utl-schedule{table-layout:fixed;width:100%;min-width:660px}
+.utl-schedule th:first-child,.utl-schedule td:first-child{width:128px;white-space:nowrap}
+.utl-schedule th:nth-child(3),.utl-schedule td:nth-child(3){width:195px;white-space:normal}
+.utl-schedule th:nth-child(2),.utl-schedule td:nth-child(2){width:auto;overflow-wrap:break-word}
