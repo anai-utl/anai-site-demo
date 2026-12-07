@@ -1,0 +1,9 @@
+ANAI/UTL — Nove imagens ilustrativas geradas por IA (07-12-2026)
+
+Destino: no GitHub, colocar os nove ficheiros .webp em assets/paineis/
+Não carregar o ZIP directamente. Extrair e carregar os nove ficheiros.
+
+A página UTL usa quatro ficheiros.
+A página A ANAI usa cinco ficheiros; o painel Missão e Valores conserva a imagem anterior.
+
+ATENÇÃO: São ilustrações criadas por IA, não fotografias reais de pessoas, instalações ou actos documentados da ANAI.
