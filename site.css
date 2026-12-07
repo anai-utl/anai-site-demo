@@ -229,3 +229,8 @@
 .utl-bio-dialog-content .utl-bio-source{margin-top:22px;border-top:1px solid #d8e6f1;padding-top:14px;display:flex;flex-wrap:wrap;gap:12px}
 .utl-bio-dialog-content .utl-bio-source a{color:var(--blue);text-decoration:underline;text-underline-offset:3px;font-weight:700}
 @media(max-width:680px){.utl-bio-dialog-content{padding:18px 16px}.utl-bio-dialog-header h2{font-size:21px}}
+
+/* Site Execução 3 — identidade do cabeçalho, sem alterar a marca no rodapé. */
+.top .brand small{font-size:22px;line-height:1.21;max-width:none;white-space:nowrap}
+@media(max-width:790px){.top .brand small{font-size:16px;line-height:1.21}}
+#form-status:empty{margin:0}
