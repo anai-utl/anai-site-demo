@@ -67,8 +67,8 @@ document.addEventListener('DOMContentLoaded',()=>{
       cards:[false,false,false]
     },
     'participar.html':{
-      hero:'assets/media2026/src_06.webp',
-      cards:[false,false,'assets/media2026/src_06.webp','assets/media2026/src_07.webp',false]
+      hero:'assets/participar/participar_banner.webp',
+      cards:['assets/participar/participar_associados.webp','assets/participar/participar_voluntariado.webp','assets/participar/participar_donativos.webp','assets/participar/participar_parcerias.webp','assets/participar/participar_recrutamento.webp']
     }
   };
   const makeTextOnly=img=>{
