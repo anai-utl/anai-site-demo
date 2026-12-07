@@ -183,3 +183,7 @@
 .source-video-link{display:inline-block;align-self:flex-start;margin-top:8px}
 #arquivo .event-card{background:linear-gradient(120deg,#f3f8fc,#fff)}
 @media(max-width:790px){.news-media img{height:185px}}
+
+/* SITE-25: cartazes sempre alinhados ao topo da caixa, sem margem automática herdada. */
+.event-card > a.event-poster-link{margin-top:0;margin-bottom:12px;flex-shrink:0;align-self:stretch}
+.event-card > a.event-poster-link .event-poster{object-position:center top}
