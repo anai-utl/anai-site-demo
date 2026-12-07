@@ -44,7 +44,7 @@ document.addEventListener('DOMContentLoaded',()=>{
   const media={
     'index.html':{
       hero:'assets/aprendizagem_ia.jpg',
-      cards:['assets/acolhimento_ia.jpg','assets/convívio_ia.jpg','assets/participacao_ia.jpg',null,null]
+      cards:['assets/acolhimento_ia.jpg','assets/convívio_ia.jpg',null,null]
     },
     'a-anai.html':{
       hero:'assets/sede_anai_fotografia_documental.jpg',
