@@ -48,7 +48,7 @@ document.addEventListener('DOMContentLoaded',()=>{
     },
     'a-anai.html':{
       hero:'assets/sede_anai_fotografia_documental.jpg',
-      cards:[null,'assets/oficina_ia.jpg',false,false,false,false]
+      cards:['assets/paineis/anai_historia.webp','assets/oficina_ia.jpg','assets/paineis/anai_recursos_humanos.webp','assets/paineis/anai_orgaos_sociais.webp','assets/paineis/anai_documentos.webp','assets/paineis/anai_sustentabilidade.webp']
     },
     'servicos-e-valencias.html':{
       hero:'assets/atividade_oficina_gerada_ia.webp',
@@ -60,7 +60,7 @@ document.addEventListener('DOMContentLoaded',()=>{
     },
     'utl.html':{
       hero:'assets/media2026/src_01.webp',
-      cards:['assets/aprendizagem_ia.jpg','assets/media2026/src_01.webp','assets/atividade_oficina_gerada_ia.webp','assets/media2026/src_02.webp','assets/media2026/src_06.webp','assets/media2026/src_07.webp']
+      cards:['assets/aprendizagem_ia.jpg','assets/paineis/utl_horarios.webp','assets/atividade_oficina_gerada_ia.webp','assets/paineis/utl_como_frequentar.webp','assets/paineis/utl_actividades.webp','assets/paineis/utl_actualidade.webp']
     },
     'noticias-e-agenda.html':{
       hero:'assets/participacao_gerada_ia.webp',
@@ -82,6 +82,20 @@ document.addEventListener('DOMContentLoaded',()=>{
     if(target===null&&facade.test(current))return;
     if(target===false||!target){makeTextOnly(img);return;}
     if(target===current)return;
+    // SITE-32: conservar a imagem anterior até as novas fotografias IA
+    // terem sido carregadas no GitHub; nunca substituir por um painel vazio.
+    if(target.startsWith('assets/paineis/')){
+      const preload=new Image();
+      preload.onload=()=>{
+        if(!img.isConnected)return;
+        img.setAttribute('src',target);
+        if(img.dataset.aiAlt)img.alt=img.dataset.aiAlt;
+        img.closest('.card, .feature')?.classList.remove('photo-text-only');
+      };
+      preload.onerror=()=>{/* manter a imagem anterior até existir o novo ficheiro */};
+      preload.src=target;
+      return;
+    }
     // Não mostrar uma fotografia errada ou repetida durante o carregamento.
     img.removeAttribute('src');
     const card=img.closest('.card, .feature');
