@@ -167,3 +167,19 @@
 #proximos-eventos .event-poster-link{width:100%;display:block;border:0;border-radius:8px;overflow:hidden;padding:0;margin:0 0 10px;background:#fff;flex:none}
 #proximos-eventos .event-poster{width:100%;height:160px;object-fit:cover;object-position:center;background:white}
 #proximos-eventos .event-poster-link:hover .event-poster{filter:brightness(.96)}
+
+/* SITE-24: molduras transparentes de fotos e cartazes em todas as páginas. */
+.event-poster-link,.event-poster,.news-media,.news-media img,
+.card-img,.feature>img,.location-top>img,.hero>img,
+.article-visual,.photo-frame,figure.photo-frame,
+.gallery-photo,.gallery-image{background:transparent!important;box-shadow:none}
+.event-poster-link,.news-media,figure.photo-frame{border-color:transparent!important}
+.event-poster{object-fit:contain;object-position:center;background:transparent!important}
+.news-media{display:block;width:100%;margin:0 0 11px;padding:0;border:0}
+.news-media img{width:100%;height:218px;object-fit:contain;object-position:center;display:block}
+#noticias-eventos .event-card{min-width:0}
+.video-embed{width:100%;aspect-ratio:16/9;overflow:hidden;margin:12px 0 10px;background:transparent!important;border:0}
+.video-embed iframe,.video-embed video{width:100%;height:100%;border:0;display:block;background:transparent}
+.source-video-link{display:inline-block;align-self:flex-start;margin-top:8px}
+#arquivo .event-card{background:linear-gradient(120deg,#f3f8fc,#fff)}
+@media(max-width:790px){.news-media img{height:185px}}
