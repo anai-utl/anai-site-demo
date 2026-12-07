@@ -68,7 +68,7 @@ document.addEventListener('DOMContentLoaded',()=>{
     },
     'participar.html':{
       hero:'assets/media2026/src_06.webp',
-      cards:[false,'assets/media2026/src_03.webp','assets/media2026/src_06.webp','assets/media2026/src_07.webp',false]
+      cards:[false,false,'assets/media2026/src_06.webp','assets/media2026/src_07.webp',false]
     }
   };
   const makeTextOnly=img=>{
@@ -110,7 +110,7 @@ document.addEventListener('DOMContentLoaded',()=>{
     'natal-ia':['assets/media2026/src_26.webp','Cartaz Natal com Inteligência Artificial'],
     'viagem-anual':['assets/media2026/src_05.webp','Cartaz Viagem Anual da UTL — Bernina Express'],
     'catedra-sousa-fernandes':['assets/media2026/src_25.webp','Cartaz Cátedra Sousa Fernandes — Rui Lobo'],
-    'campanha-solidaria-animais':['assets/media2026/src_06.webp','Fotografia da acção solidária divulgada pela ANAI'],
+    
     'formacao-cuidara-de-mim':['assets/media2026/2026-11-11_quem_cuidara_de_mim.webp','Cartaz da formação Quem cuidará de mim?'],
     'encontro-pedro-vaz-serra':['assets/media2026/2026-11-04_encontro_pedro_vaz_serra.webp','Cartaz do encontro com Pedro Vaz Serra'],
     'viagem-irmania-caramulo':['assets/media2026/2026-10-30_viagem_irmania_caramulo.webp','Cartaz da viagem à Irmânia e ao Caramulo'],
@@ -186,4 +186,36 @@ document.addEventListener('DOMContentLoaded',()=>{
   const agenda=document.getElementById('arquivo-eventos');
   // Os cartazes na Agenda são tratados pelo bloco SITE-20;
   // as capas acima estão reservadas à página inicial.
+});
+
+/* SITE-24: fotografias documentais e vídeo na secção Notícias. */
+document.addEventListener('DOMContentLoaded',()=>{
+  document.querySelectorAll('.news-media[data-photo-if-available]').forEach(container=>{
+    const url=container.dataset.photoIfAvailable;
+    const im=new Image();
+    im.onload=()=>{
+      if(!container.isConnected)return;
+      im.alt=container.dataset.photoAlt||'Fotografia da actividade';
+      im.loading='lazy';
+      container.append(im);
+    };
+    im.src=url;
+  });
+  // Prioridade ao MP4 de origem, quando for carregado. Caso contrário,
+  // conserva-se o leitor incorporado e a hiperligação para o Facebook.
+  const box=document.querySelector('#video-anai-caceres .video-embed');
+  if(box){
+    const src='assets/media2026/apresentacao_anai_caceres.mp4';
+    fetch(src,{method:'HEAD'}).then(r=>{
+      if(!r.ok||!box.isConnected)return;
+      const video=document.createElement('video');
+      video.controls=true;
+      video.preload='metadata';
+      video.playsInline=true;
+      video.setAttribute('aria-label','Apresentação institucional da ANAI em castelhano');
+      const source=document.createElement('source');source.src=src;source.type='video/mp4';
+      video.appendChild(source);
+      box.replaceChildren(video);
+    }).catch(()=>{});
+  }
 });
