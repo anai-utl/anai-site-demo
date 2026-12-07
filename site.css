@@ -231,7 +231,7 @@
 @media(max-width:680px){.utl-bio-dialog-content{padding:18px 16px}.utl-bio-dialog-header h2{font-size:21px}}
 
 /* Site Execução 3 — identidade do cabeçalho, sem alterar a marca no rodapé. */
-.top .brand small{font-size:25px;line-height:1.14;letter-spacing:-.45px;max-width:none;white-space:nowrap;text-transform:uppercase}
+.top .brand small{font-size:25px;line-height:1.14;letter-spacing:-.45px;max-width:none;white-space:nowrap;text-transform:lowercase;color:#906900}
 @media(max-width:790px){.top .brand small{font-size:clamp(12px,3.8vw,22px);line-height:1.14;letter-spacing:-.3px}.top>.brand{gap:7px}.top{gap:7px}}
 @media(max-width:380px){.top .brand img{width:44px;height:44px}.top{padding-left:10px;padding-right:10px}.hamburger{padding:9px 8px}}
 .footer-legal .complaints-link{display:inline-block;margin-top:8px;max-width:100%}.footer-legal .complaints-link img{width:150px;height:auto;max-width:100%;display:block}
