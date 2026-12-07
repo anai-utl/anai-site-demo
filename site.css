@@ -187,3 +187,22 @@
 /* SITE-25: cartazes sempre alinhados ao topo da caixa, sem margem automática herdada. */
 .event-card > a.event-poster-link{margin-top:0;margin-bottom:12px;flex-shrink:0;align-self:stretch}
 .event-card > a.event-poster-link .event-poster{object-position:center top}
+
+/* SITE-28 — Catálogo documental e Estatutos apresentados em caixas. */
+.institutional-documents{margin-top:19px;align-items:stretch}
+.institutional-document{display:flex;flex-direction:column;justify-content:space-between}
+.institutional-document h3{margin:0 0 11px}
+.institutional-document .document-actions{margin-top:auto;padding-top:10px;align-items:stretch}
+.institutional-document .document-actions .btn{font-size:13px}
+.statutes-frontmatter{margin:14px 0 20px;color:#516b81;font-size:14px;line-height:1.55}
+.statutes-frontmatter h4{font-size:16px;margin:6px 0;color:var(--navy)}
+.statutes-frontmatter p{margin:6px 0;white-space:pre-line}
+.statute-chapter .statute-subheading{font-size:18px;color:var(--navy);margin:22px 0 13px}
+.statute-chapter .statute-grid{margin:13px 0 17px;align-items:stretch}
+.statute-chapter .statute-article{min-width:0;background:#f6fbff}
+.statute-chapter .statute-article h3{font-size:19px;line-height:1.35;color:var(--navy)}
+.statute-chapter .statute-article p{font-size:15px;line-height:1.65;white-space:pre-line;overflow-wrap:anywhere;margin:0 0 13px}
+.statutes-approval{background:#f6fbff;border:1px solid var(--border);border-radius:14px;padding:20px 24px}
+.statutes-approval p{white-space:pre-line;font-size:15px;line-height:1.55;margin:0 0 10px}
+@media(max-width:790px){.statute-chapter .statute-grid{grid-template-columns:1fr}.institutional-document .document-actions{flex-direction:column;align-items:stretch}.statutes-approval{padding:16px}}
+@media print{.statute-chapter .statute-grid{grid-template-columns:1fr}.statute-chapter .detail{break-inside:avoid}.institutional-document .document-actions{display:none}}
