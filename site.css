@@ -236,3 +236,11 @@
 @media(max-width:380px){.top .brand img{width:44px;height:44px}.top{padding-left:10px;padding-right:10px}.hamburger{padding:9px 8px}}
 .footer-legal .complaints-link{display:inline-block;margin-top:8px;max-width:100%}.footer-legal .complaints-link img{width:150px;height:auto;max-width:100%;display:block}
 #form-status:empty{margin:0}
+
+/* SITE Execução 3 — título institucional em três linhas, sem sobreposição. */
+.top>.brand{flex:0 0 auto;min-width:0}
+.top .brand small{font-size:24px;line-height:1.04;letter-spacing:-.4px}
+.top>.brand>span{flex:0 0 auto}
+@media(min-width:1281px){.top{gap:16px}.top .navigation{flex:0 0 auto;min-width:max-content}.top .navigation a{padding-right:7px}.top .navigation a+a{padding-left:15px}}
+@media(max-width:790px){.top .brand small{font-size:clamp(13px,3.8vw,19px);line-height:1.08;letter-spacing:-.2px}}
+.footer-legal .copyright{margin:8px 0 0}
