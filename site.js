@@ -52,7 +52,7 @@ document.addEventListener('DOMContentLoaded',()=>{
     },
     'servicos-e-valencias.html':{
       hero:'assets/atividade_oficina_gerada_ia.webp',
-      cards:[null,'assets/apoio_ia.jpg',false,'https://static.wixstatic.com/media/98af01_1b0340b15bb34e54a4530e539aef2fc4~mv2.png/v1/fill/w_1536,h_534,al_c,q_90,enc_avif,quality_auto/98af01_1b0340b15bb34e54a4530e539aef2fc4~mv2.png',false,false]
+      cards:[null,'assets/apoio_ia.jpg','assets/paineis/anai_recursos_humanos.webp','assets/participar/participar_banner.webp','assets/participar/participar_donativos.webp','assets/aprendizagem_ia.jpg']
     },
     'centro-de-dia.html':{
       hero:'assets/acolhimento_ia.jpg',
@@ -281,4 +281,22 @@ document.addEventListener('DOMContentLoaded',()=>{
   p.append(link);card.append(p);
   if(cfg[2])card.append(make('p','utl-plan-warning',cfg[2]));
  });
+});
+
+/* SITE-34: cartões de respostas sociais. As imagens locais carregam primeiro;
+   imagens institucionais externas substituem-nas apenas se carregarem. */
+document.addEventListener('DOMContentLoaded',()=>{
+  if(!location.pathname.endsWith('/servicos-e-valencias.html'))return;
+  document.querySelectorAll('.card .card-img[data-photo-priority]').forEach(img=>{
+    const url=img.dataset.photoPriority;
+    if(!url)return;
+    const preferred=new Image();
+    preferred.onload=()=>{
+      if(!img.isConnected||!preferred.naturalWidth)return;
+      img.src=url;
+      img.alt=img.dataset.priorityAlt||img.alt;
+    };
+    preferred.onerror=()=>{};
+    preferred.src=url;
+  });
 });
